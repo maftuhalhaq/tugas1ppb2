@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "999839806871",
+    "project_id": "resepappsaya",
+    "storage_bucket": "resepappsaya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999839806871:android:b5aa0d0e103981e1f800d2",
+        "android_client_info": {
+          "package_name": "com.example.tugas1ppb2apkresep_maftuhalhaq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx244GF2_4aK76I_cRYbuBbaLoy8juulk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
