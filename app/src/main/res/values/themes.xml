@@ -1,13 +1,30 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <style name="Base.Theme.Ppb2_maftuhalhaq" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">#0D6EFD</item>
-        <item name="colorPrimaryVariant">#1565C0</item>
-        <item name="colorOnPrimary">#FFFFFF</item>
-        <item name="colorSecondary">#2196F3</item>
-        <item name="colorOnSecondary">#FFFFFF</item>
-        <item name="colorControlActivated">#0D6EFD</item>
+
+    <!-- Tema Aplikasi Anda (pastikan ini sudah ada dan benar) -->
+    <style name="Theme.Tugas1ppb2apkresep_maftuhalhaq" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- ... atribut tema Anda ... -->
+        <item name="colorPrimary">@color/orange_dark</item>
+        <item name="colorOnSurface">@color/brown_dark</item>
+        <item name="colorOutline">@color/brown_medium</item>
+        <!-- ... -->
     </style>
 
+    <!-- === TAMBAHKAN STYLE BARU INI === -->
+    <style name="RecipeInputLayoutStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <!-- Warna Hint/Label (saat idle dan saat melayang) -->
+        <item name="hintTextColor">@color/brown_dark</item> <!-- #4E342E -->
+        <!-- Warna Garis Tepi (saat idle) -->
+        <item name="boxStrokeColor">@color/text_input_box_stroke</item>
+        <!-- Warna Teks Input -->
+        <item name="android:textColor">@color/brown_dark</item>
+    </style>
 
-    <style name="Theme.Ppb2_maftuhalhaq" parent="Base.Theme.Ppb2_maftuhalhaq" />
+    <!-- Definisikan selector warna untuk garis tepi (optional tapi bagus) -->
+    <color name="text_input_box_stroke">
+        <selector xmlns:android="http://schemas.android.com/apk/res/android">
+            <item android:state_focused="true" android:color="?attr/colorPrimary"/> <!-- Oranye saat fokus -->
+            <item android:color="?attr/colorOutline"/> <!-- Coklat Sedang/Abu saat idle -->
+        </selector>
+    </color>
+
 </resources>

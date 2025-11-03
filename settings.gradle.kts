@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "23510023_tugas1ppb2apkresep_maftuhalhaq"
+rootProject.name = "tugas1ppb2apkresep_maftuhalhaq"
 include(":app")

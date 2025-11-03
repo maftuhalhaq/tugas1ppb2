@@ -51,29 +51,27 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
-    implementation(platform("com.google.firebase:firebase-bom:34.3.0"))
+    dependencies {
 
 
-    implementation("com.google.firebase:firebase-auth")
+        // ... (dependensi lain di atas)
 
+        // Firebase BoM
+        implementation(platform("com.google.firebase:firebase-bom:34.3.0"))
+        implementation("com.google.firebase:firebase-auth")
+        implementation("com.google.firebase:firebase-firestore") // Cukup satu kali
 
-    // Also add the dependencies for the Credential Manager libraries and specify their versions
-    implementation("androidx.credentials:credentials:1.3.0")
-    implementation("androidx.credentials:credentials-play-services-auth:1.3.0")
-    implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")
+        // Credential Manager
+        implementation("androidx.credentials:credentials:1.3.0")
+        implementation("androidx.credentials:credentials-play-services-auth:1.3.0")
+        implementation("com.google.android.libraries.identity.googleid:googleid:1.1.1")
 
+        // UI Libraries
+        implementation("androidx.cardview:cardview:1.0.0")
+        implementation("com.google.android.material:material:1.12.0") // Cukup satu kali
+        implementation("io.coil-kt:coil:2.6.0")
 
-    // Declare the dependency for the Cloud Firestore library
-    // When using the BoM, you don't specify versions in Firebase library dependencies
-    implementation("com.google.firebase:firebase-firestore")
-
-
-    implementation("androidx.cardview:cardview:1.0.0") // Tambahkan baris ini
-    implementation ("com.google.android.material:material:1.12.0") // Versi bisa disesuaikan
-
-    implementation ("com.google.android.material:material:1.12.0")
-
-    implementation("io.coil-kt:coil:2.6.0") // Library untuk memuat gambar
-
+        // ... (dependensi lain di bawah)
+    }
 }
 
